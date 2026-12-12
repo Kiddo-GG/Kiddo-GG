@@ -1,6 +1,7 @@
 Greetings!👋 My name is PRITISH. I am currently a freshman majoring in CSE with specialization in IoT & Cybersecurity & Blockchain technology @KIIT-DU.
 
 <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" width="40" height="40"> <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" width="40" height="40">
+
 Currently I am proficient these two languages.
 
 
